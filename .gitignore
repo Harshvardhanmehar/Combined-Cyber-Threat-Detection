@@ -1,0 +1,45 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and OS files
+.DS_Store
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local project files
+project_structure.txt
+
+# Development reference folders
+.agents/
+.claude/
+.ipynb_checkpoints/
+
+# Exclude duplicate and intermediate datasets
+/data/*
+!/data/.gitkeep
+
+/data/nsl-kdd/*
+!/data/nsl-kdd/KDDTrain_multiclass.csv
+!/data/nsl-kdd/KDDTest_multiclass.csv
+
+# Exclude experimental models
+/models/*
+!/models/extra_trees_threshold_candidate.pkl
+!/models/multiclass/
+
+/models/multiclass/*
+!/models/multiclass/extra_trees_multiclass.pkl
+
+# Exclude experimental reports
+/reports/*
+!/reports/multiclass/
+/reports/multiclass/*
+!/reports/multiclass/two_stage_predictions.csv

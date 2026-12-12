@@ -315,8 +315,6 @@ This project provides a practical academic implementation of machine learning te
 
 ## Author
 
-**MCA Advanced Project**
-
 **Project Title:** Combined Cyber Threat Detection System
 
 **Technologies:** Python, Machine Learning, Scikit-learn and Streamlit

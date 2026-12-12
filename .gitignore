@@ -25,8 +25,13 @@ project_structure.txt
 # Exclude duplicate and intermediate datasets
 /data/*
 !/data/.gitkeep
+!/data/nsl-kdd/
 
 /data/nsl-kdd/*
+
+/data/nsl-kdd/*
+!/data/nsl-kdd/KDDTrain_multiclass.csv
+!/data/nsl-kdd/KDDTest_multiclass.csv
 !/data/nsl-kdd/KDDTrain_multiclass.csv
 !/data/nsl-kdd/KDDTest_multiclass.csv
 
